@@ -160,3 +160,12 @@
 6. I record the investigation notes and update the exception status.
 7. Once the payment is identified and handled, I mark the exception as Resolved.
 8. I export the payment and exception records into Excel for further processing.
+
+---
+
+## Acknowledgement
+
+- **ChatGPT (OpenAI):** Referred to for guidance, ideas and assistance in organising and refining parts of the use case.
+- **Figma AI:** Used to generate wireframe suggestions and explore possible interface designs.
+
+The final use case and design decisions were reviewed and refined by me to suit the project requirements.
