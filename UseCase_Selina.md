@@ -1,13 +1,5 @@
 # Use Case: Customer and Invoice Record Management
 
-**Owner:** Selina
-**Group:** IT1925-03
-**Feature:** Feature 3 – Invoice & Customer Management
-**Client:** OVOL Singapore (paper and print media wholesale)
-**Wireframe reference:** Figma frames 03.1 to 03.7
-
----
-
 ## 1. Actor
 **Primary actor:** Accountant (OVOL staff member who manages customer records and invoice information)
 
