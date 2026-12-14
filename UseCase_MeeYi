@@ -29,36 +29,33 @@ The system saves the payment information and adds the new transaction to the pay
 The user can select View to review the details of an existing payment record.
 
 6. Alternative and Exception Flows
-
 A1 – Search Payment Records
 The user clicks Search, selects a search field and chooses a sample value. The system filters the payment records according to the selected criteria.
-
 A2 – Edit Payment
 The user clicks Edit on an existing payment record to modify its information. The system displays the existing payment details. The user updates the necessary information and selects Save. The system validates the changes and updates the payment record successfully.
-
 A3 – Delete Payment
 The user clicks Delete to remove an existing payment record. The system displays a confirmation notification asking the user to confirm the deletion. Upon confirmation, the system removes the payment record and updates the payment records table.
-
 A4 – Missing Information
 If required information is incomplete, the system prompts the user to provide the missing details before saving.
-
 A5 – Invalid Payment Amount
 If the payment amount entered is zero, negative, or contains invalid characters, the system displays an error message and prevents the payment from being saved.
-
 A6 – Invalid Payment Date
 If an invalid date is entered, the system prompts the user to enter a valid payment date before continuing.
-
 A7 – Payment Record Not Found
 If no payment records match the selected search criteria, the system displays a message indicating that no matching records were found.
-
 A8 – User Cancels Add Payment
 If the user selects Cancel while creating a payment, the system discards any entered information and returns to the Payment Transaction Management page.
-
 A9 – User Cancels Delete Payment
 If the user selects Cancel on the delete confirmation notification, the payment record remains unchanged and the system returns to the payment records table.
-
 A10 – System Error During Save
-If a system or database error occurs while saving a payment record, the system displays an error message and no information is saved.
+If a system or database error occurs while saving a payment record, the system displays an error message and no information is saved
+
+7. Postconditions
+Successful Payment Creation: The new payment record is saved in the system and displayed in the payment records table.
+Successful Payment Update: The updated payment information is saved, and the payment records table reflects the latest changes.
+Successful Payment Deletion: The selected payment record is removed from the system, and the payment summaries are updated.
+Payment Retrieval: The selected payment details are displayed to the user without modifying the existing record.
+Unsuccessful Transaction: If validation fails or a system error occurs, the payment record remains unchanged.
 
 8. Validation Rules
 Payer Name is required.
