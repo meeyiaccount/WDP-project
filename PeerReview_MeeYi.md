@@ -3,7 +3,7 @@
 ## 1. Reviewer Information
 - **Reviewer:** Mee Yi
 - **Group:** IT1925-03
-- **Reviewed Member:** Ishpal
+- **Reviewed Member:** Selina
 - **Feature:** Payment Proof Management
 - **Project:** OVOL Payment-Receipt Entry System
 
