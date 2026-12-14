@@ -1,6 +1,6 @@
 # Peer Review - Payment Matching & Allocation
 
-## Student/Reviewer
+## Reviewer
 
 Weslyn Wong
 
