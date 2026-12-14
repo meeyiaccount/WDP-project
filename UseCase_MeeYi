@@ -1,11 +1,6 @@
 Use Case: Ovol Payment Transaction Management System
 1. Use Case Overview
-Use Case ID: UC-01
-Use Case Name: Manage Payment Transactions
-System Name: Ovol Credit Control System
-Primary Users Involved: Credit Control Staff and Finance Employees
-Goal: To record, view, search and manage customer payment transactions accurately.
-Trigger: A user needs to add a new payment or manage an existing payment record.
+Owner: Mee Yi Group: IT1925-03 Feature: Feature 2 – Payment Transaction Management Client: OVOL Singapore (paper and print media wholesale)
 
 2. Use Case Description
 The Ovol Payment Transaction Management System allows credit control staff and finance employees to manage customer payment records through a centralised platform.
