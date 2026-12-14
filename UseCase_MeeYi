@@ -31,7 +31,7 @@ The user can select View to review the details of an existing payment record.
 6. Alternative Flows
 A1 – Search Payment Records: The user clicks Search, selects a search field and chooses a sample value. The system filters the payment records according to the selected criteria.
 A2 – Edit Payment: The user clicks Edit on an existing payment record to modify its information.
-A3 – Delete Payment: The user clicks Delete to remove an existing payment record, subject to confirmation.
+A3 – Delete Payment: The user clicks Delete to remove an existing payment record, and a notification pops out to ask the user to confirm the action of deleting.
 A4 – Missing Information: If required information is incomplete, the system prompts the user to provide the missing details before saving.
 
 7. Postconditions
