@@ -28,7 +28,7 @@ The process can become time-consuming when handling:
 - Partial payments
 - Payment allocation corrections
 
-A more efficient matching and allocation workflow is required to reduce manual effort and improve payment processing accuracy. 【1-e49ada】
+A more efficient matching and allocation workflow is required to reduce manual effort and improve payment processing accuracy. 
 
 ---
 
@@ -59,7 +59,7 @@ Allow credit control staff to automatically match customer payments to open invo
 6. Staff selects a payment.
 7. Staff confirms the allocation.
 8. The system updates invoice records.
-9. Allocation history is recorded. 【1-e49ada】
+9. Allocation history is recorded. 
 
 ---
 
@@ -67,19 +67,19 @@ Allow credit control staff to automatically match customer payments to open invo
 
 ### FIFO Allocation
 
-If no invoice reference is provided, the system allocates the payment to the oldest outstanding invoices first using FIFO logic. 【1-e49ada】
+If no invoice reference is provided, the system allocates the payment to the oldest outstanding invoices first using FIFO logic. 
 
 ### Multi-Invoice Allocation
 
-One customer payment may be allocated across multiple invoices when necessary. 【1-e49ada】
+One customer payment may be allocated across multiple invoices when necessary. 
 
 ### Partial Payment Handling
 
-If a payment amount is insufficient to fully settle an invoice, the invoice is marked as partially paid and the remaining outstanding balance is tracked. 【1-e49ada】
+If a payment amount is insufficient to fully settle an invoice, the invoice is marked as partially paid and the remaining outstanding balance is tracked. 
 
 ### Allocation Reversal
 
-Staff can reverse incorrect allocations using the Void Match function. The reversal reason is recorded and the allocation history is updated. 【1-e49ada】
+Staff can reverse incorrect allocations using the Void Match function. The reversal reason is recorded and the allocation history is updated. 
 
 ---
 
