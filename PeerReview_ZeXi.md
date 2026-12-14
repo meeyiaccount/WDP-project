@@ -3,9 +3,9 @@
 
 ## 1. Review Information
 - **Feature:** Feature 2 – Payment Transaction Management
-- **Reviewer:** [Ze xi]
+- **Reviewer:** Ze xi
 - **Group:** IT1925-03
-- **Reviewed Member:** [Mee Yi]
+- **Reviewed Member:**  Mee Yi
 
 ## 2. Strengths
 - The use case clearly explains how credit control staff and finance employees manage payment transactions.
