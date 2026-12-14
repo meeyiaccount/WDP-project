@@ -6,6 +6,7 @@ Weslyn Wong
 
 ---
 ### Reviewed: Ishpal
+### Feature: Payment Proof Managenent
 ### Feedback
 
 The feature covers both the normal upload workflow and edge cases such as unsupported file types and duplicate payment proofs. The flowcharts are easy to follow and the prototype reflects the business requirements gathered from OVOL.
