@@ -1,8 +1,7 @@
-# Peer Review - Payment Matching & Allocation
+# Peer Review 
 
-## Reviewer
-
-Weslyn Wong
+## Reviewer: Weslyn Wong
+### Feature: Payment Matching & Allocation
 
 ---
 ### Reviewed: Ishpal
