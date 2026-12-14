@@ -1,0 +1,58 @@
+Use Case: Ovol Payment Transaction Management System
+1. Use Case Overview
+Use Case ID: UC-01
+Use Case Name: Manage Payment Transactions
+System Name: Ovol Credit Control System
+Primary Users Involved: Credit Control Staff and Finance Employees
+Goal: To record, view, search and manage customer payment transactions accurately.
+Trigger: A user needs to add a new payment or manage an existing payment record.
+
+2. Use Case Description
+The Ovol Payment Transaction Management System allows credit control staff and finance employees to manage customer payment records through a centralised platform.
+Users can view recorded payments, monitor total payment amounts and check payment statuses, including Posted and Pending Review. The system also allows users to search for specific payment records, add new payments and view existing transaction details.
+When adding a payment, users enter the payer's name, payment date, payment amount and bank reference. The system records the information along with the selected payment status to maintain organised and accessible payment records.
+
+3. Users Involved
+Credit Control Staff: Manages payment transactions, monitors payment statuses and checks payment records.
+Finance Employees: Records new payments, verifies transaction information and maintains payment records.
+System: Stores payment information, displays transaction summaries and allows users to search and retrieve payment records.
+
+4. Preconditions
+The user must be logged into the Ovol Credit Control System.
+The user must have access to the Payment Transaction Management module.
+The user must have the necessary permissions to manage payment records.
+
+5. Main Success Scenario (Basic Flow)
+The user navigates to Payment Transaction Management through the sidebar.
+The system displays the payment dashboard, including total recorded payments, posted payments and pending reviews.
+The user clicks Add Payment to create a new transaction.
+The system displays the payment entry form.
+The user enters the payer's name, payment date, payment amount and bank reference.
+The user selects the payment status.
+The user clicks Save Payment.
+The system saves the payment information and adds the new transaction to the payment records table.
+The user can select View to review the details of an existing payment record.
+
+6. Alternative Flows
+A1 – Search Payment Records: The user clicks Search, selects a search field and chooses a sample value. The system filters the payment records according to the selected criteria.
+A2 – Edit Payment: The user clicks Edit on an existing payment record to modify its information.
+A3 – Delete Payment: The user clicks Delete to remove an existing payment record, subject to confirmation.
+A4 – Missing Information: If required information is incomplete, the system prompts the user to provide the missing details before saving.
+
+7. Postconditions
+Successful Completion:
+New payment information is saved in the system.
+The payment record appears in the payment records table.
+Payment summaries and statuses reflect the recorded transactions.
+
+Unsuccessful Completion:
+The payment information is not saved.
+The system displays an appropriate error or validation message.
+The user can correct the information and try again.
+
+8. Expected Benefits
+Improved Efficiency: Simplifies the process of recording and managing payment transactions.
+Better Organisation: Maintains payment records in one centralised system.
+Easy Tracking: Allows employees to monitor posted payments and pending reviews.
+Faster Retrieval: Search functionality helps users locate specific payment records quickly.
+Improved Accuracy: Structured input fields help reduce manual data entry errors.
