@@ -28,31 +28,63 @@ The user clicks Save Payment.
 The system saves the payment information and adds the new transaction to the payment records table.
 The user can select View to review the details of an existing payment record.
 
-6. Alternative Flows
-A1 – Search Payment Records: The user clicks Search, selects a search field and chooses a sample value. The system filters the payment records according to the selected criteria.
-A2 – Edit Payment: The user clicks Edit on an existing payment record to modify its information.
-A3 – Delete Payment: The user clicks Delete to remove an existing payment record, and a notification pops out to ask the user to confirm the action of deleting.
-A4 – Missing Information: If required information is incomplete, the system prompts the user to provide the missing details before saving.
+6. Alternative and Exception Flows
 
-7. Postconditions
-Successful Completion:
-New payment information is saved in the system.
-The payment record appears in the payment records table.
-Payment summaries and statuses reflect the recorded transactions.
+A1 – Search Payment Records
+The user clicks Search, selects a search field and chooses a sample value. The system filters the payment records according to the selected criteria.
 
-Unsuccessful Completion:
-The payment information is not saved.
-The system displays an appropriate error or validation message.
-The user can correct the information and try again.
+A2 – Edit Payment
+The user clicks Edit on an existing payment record to modify its information. The system displays the existing payment details. The user updates the necessary information and selects Save. The system validates the changes and updates the payment record successfully.
 
-8. Expected Benefits
+A3 – Delete Payment
+The user clicks Delete to remove an existing payment record. The system displays a confirmation notification asking the user to confirm the deletion. Upon confirmation, the system removes the payment record and updates the payment records table.
+
+A4 – Missing Information
+If required information is incomplete, the system prompts the user to provide the missing details before saving.
+
+A5 – Invalid Payment Amount
+If the payment amount entered is zero, negative, or contains invalid characters, the system displays an error message and prevents the payment from being saved.
+
+A6 – Invalid Payment Date
+If an invalid date is entered, the system prompts the user to enter a valid payment date before continuing.
+
+A7 – Payment Record Not Found
+If no payment records match the selected search criteria, the system displays a message indicating that no matching records were found.
+
+A8 – User Cancels Add Payment
+If the user selects Cancel while creating a payment, the system discards any entered information and returns to the Payment Transaction Management page.
+
+A9 – User Cancels Delete Payment
+If the user selects Cancel on the delete confirmation notification, the payment record remains unchanged and the system returns to the payment records table.
+
+A10 – System Error During Save
+If a system or database error occurs while saving a payment record, the system displays an error message and no information is saved.
+
+8. Validation Rules
+Payer Name is required.
+Payment Date is required and must be a valid date.
+Payment Amount is required and must be greater than zero.
+Bank Reference is required.
+Payment Status is required and must be either Posted or Pending Review.
+The system does not allow incomplete payment records to be saved.
+
+9. Business Rules
+Every payment record must include a payer name, payment date, payment amount, bank reference and payment status.
+Payment amounts must be greater than zero.
+Only authorized users can add, edit or delete payment records.
+Every delete action requires confirmation before the payment record is removed.
+The system automatically updates payment summaries whenever a payment is added, edited or deleted.
+All payment records must be stored within the Payment Transaction Management System for future reference and retrieval.
+
+10. Expected Benefits
 Improved Efficiency: Simplifies the process of recording and managing payment transactions.
 Better Organisation: Maintains payment records in one centralised system.
 Easy Tracking: Allows employees to monitor posted payments and pending reviews.
 Faster Retrieval: Search functionality helps users locate specific payment records quickly.
 Improved Accuracy: Structured input fields help reduce manual data entry errors.
 
-9. Tools Used:
+11. Tools Used:
 Chatgpt to create a prompt to prompt figma AI to create me a wireframe and refine my Use Case
 Figma AI to help me create my wireframe.
 Canva Cora AI to help me refine my slides.
+Meta AI to refine my Use Case
